@@ -1,1 +1,9 @@
 Welcome to the ComputerAnimation wiki!
+
+[Universities](https://github.com/lorentzo/ComputerAnimation/wiki/Universities)
+
+[Books](https://github.com/lorentzo/ComputerAnimation/wiki/Books)
+
+[Conferences and papers](https://github.com/lorentzo/ComputerAnimation/wiki/Conferences&Papers)
+
+[Blogs and articles](https://github.com/lorentzo/ComputerAnimation/wiki/Blogs&Articles)
