@@ -6,7 +6,7 @@ Aachen physically-based animation: https://animation.rwth-aachen.de/course/6/
 
 Stanford animation and sound: https://graphics.stanford.edu/courses/cs448z/
 
---
+---
 
 List of universities for Computer graphics: https://github.com/lorentzo/IntroductionToComputerGraphics/wiki/Universities
 
