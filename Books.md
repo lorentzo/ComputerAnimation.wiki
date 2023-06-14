@@ -6,6 +6,8 @@ R. Parent: Computer Animation: Algorithms and Techniques [here](https://www.amaz
 
 J. Wiley: 3D Animation Essentials [here](https://www.amazon.de/-/en/Andy-Beane/dp/1118147480/ref=sr_1_2?crid=1S8D8A2YV1UT1&keywords=3d+computer+animation&qid=1686731764&sprefix=3d+computer+animation%2Caps%2C84&sr=8-2)
 
+Physically-based animation: https://iphys.files.wordpress.com/2020/01/erleben.ea05.pdf
+
 ## Traditional animation
 
 The ILLUSION OF LIFE: DISNEY ANIMATION [here](https://www.amazon.de/Illusion-Life-Disney-Animation-Editions/dp/0786860707)
