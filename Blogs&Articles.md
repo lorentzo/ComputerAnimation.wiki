@@ -2,6 +2,8 @@
 
 Physically-based animation: https://www.physicsbasedanimation.com/about/
 
+Physics-based animation: https://iphys.wordpress.com/
+
 Algorithmic botany: http://algorithmicbotany.org/
 
 ## Articles
