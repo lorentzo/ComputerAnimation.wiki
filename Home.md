@@ -9,3 +9,5 @@ Welcome to the ComputerAnimation wiki!
 [Blogs and articles](https://github.com/lorentzo/ComputerAnimation/wiki/Blogs&Articles)
 
 [Studios](https://github.com/lorentzo/ComputerAnimation/wiki/Studios)
+
+[My old animation wiki](https://github.com/lorentzo/Animation)
