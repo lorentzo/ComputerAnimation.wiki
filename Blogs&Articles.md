@@ -2,6 +2,8 @@
 
 Physically-based animation: https://www.physicsbasedanimation.com/about/
 
+Algorithmic botany: http://algorithmicbotany.org/
+
 ## Articles
 
 12 principles of animation: https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation
