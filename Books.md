@@ -1,3 +1,5 @@
+Note: some books are not publicly available, but looking at table of contents can give a nice idea how to structure computer animation field.
+
 ## Computer animation
 
 I. kerlow: The Art of 3D Computer Animation and Effects [here](https://www.amazon.de/-/en/Isaac-V-Kerlow/dp/0470084901/ref=sr_1_2?crid=1RVOUV23VKCML&keywords=computer+animation&qid=1686731713&sprefix=computer+animation%2Caps%2C102&sr=8-2)
