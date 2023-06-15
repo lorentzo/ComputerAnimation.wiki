@@ -2,11 +2,15 @@ Note: some books are not publicly available, but looking at table of contents ca
 
 ## Computer animation
 
+### High-level
+
 I. kerlow: The Art of 3D Computer Animation and Effects [here](https://www.amazon.de/-/en/Isaac-V-Kerlow/dp/0470084901/ref=sr_1_2?crid=1RVOUV23VKCML&keywords=computer+animation&qid=1686731713&sprefix=computer+animation%2Caps%2C102&sr=8-2)
 
-R. Parent: Computer Animation: Algorithms and Techniques [here](https://www.amazon.com/Computer-Animation-Algorithms-Rick-Parent/dp/0124158420)
-
 J. Wiley: 3D Animation Essentials [here](https://www.amazon.de/-/en/Andy-Beane/dp/1118147480/ref=sr_1_2?crid=1S8D8A2YV1UT1&keywords=3d+computer+animation&qid=1686731764&sprefix=3d+computer+animation%2Caps%2C84&sr=8-2)
+
+### Low-level
+
+R. Parent: Computer Animation: Algorithms and Techniques [here](https://www.amazon.com/Computer-Animation-Algorithms-Rick-Parent/dp/0124158420)
 
 Physically-based animation: https://iphys.files.wordpress.com/2020/01/erleben.ea05.pdf
 
