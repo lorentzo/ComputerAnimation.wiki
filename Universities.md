@@ -1,5 +1,7 @@
 **Stanford animation:** http://graphics.stanford.edu/courses/cs348c/ and [this](https://online.stanford.edu/courses/cs348c-computer-graphics-animation-and-simulation)
 
+Waterloo animation: https://cs.uwaterloo.ca/~c2batty/ 
+
 ETH animation: https://cgl.ethz.ch/research/animation/
 
 Aachen physically-based animation: https://animation.rwth-aachen.de/course/6/
