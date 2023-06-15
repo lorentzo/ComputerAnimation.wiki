@@ -10,4 +10,4 @@ Welcome to the ComputerAnimation wiki!
 
 [Studios](https://github.com/lorentzo/ComputerAnimation/wiki/Studios)
 
-[My old animation wiki](https://github.com/lorentzo/Animation)
+[My old animation repo](https://github.com/lorentzo/Animation)
